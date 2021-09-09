@@ -56,3 +56,14 @@
 * More recently it was found that Brahe's brother had showed up twice asking for money.
 * Another hair from the other side of his mustache was tested and no mercury was found.
 * Finally found that mercury was used to treat infection and that Brahe had a bladder infection for decades that weakened his bladder lining to the point that it burst and killed him.
+
+*** 
+
+3. Kepler continued...
+* After Brahe gave all of the data to Kepler and died, Kepler took over his job.
+* Brahe told Kepler to pay special attention to Mars.
+* Brahe had been taking measurements of Mars every 621 days which was when Mars was back in the same place.
+* His math was accurate to within 3" of arc except two data points.
+* He then realized that the orbit of Mars could not be a perfect circle and when he charted the position of Mars he found it was an ellipse.
+* Made his first law.
+* - Planet's orbit in an ellipse with the sun at one focus.
