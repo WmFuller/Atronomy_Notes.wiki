@@ -67,3 +67,19 @@
 * He then realized that the orbit of Mars could not be a perfect circle and when he charted the position of Mars he found it was an ellipse.
 * Made his first law.
 * - Planet's orbit in an ellipse with the sun at one focus.
+* Describes that the planets move at different speeds during their orbits.
+* Drew two triangles from the focus and found that the area of both triangles were the same.
+* - Planet's sweep out equal areas in equal times.
+* Got fired from his job, probably because he wasn't a partier.
+* Is excommunicated from the Lutheran church, and is not Catholic.
+* 30 years war started in Prague, resulting in a spread of a cholera epidemic.
+* Kepler loses his wife and children to the epidemic.
+* Writes the worlds first SciFi book in order to make money.
+* It was about his mother casting a spell that made him go to the moon.
+* People arrested his mother and nearly burnt her at the stake.
+* Kepler wrote his third law.
+* - T^2 & r^3 (& stands for alpha in this instance).
+* Writes a book called Harmonices Mundi, third law is in the middle.
+* Sends the book to his friend Galileo.
+* These laws are universal, we admire Kepler because he continued to do research under the most horrific circumstances, and because he gave up his most cherished belief due to two data points.
+* Writes to Galileo that he believes that in the future mankind will go to the moon using ships adapted to the winds of the heavens.
