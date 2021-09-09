@@ -30,4 +30,29 @@
 2. Tycho Brahe
 * Very rich.
 * Father saw that a carriage has gone into a frozen lake, saved the man from the carriage who turned out to be the king of Denmark, who then made him extremely wealthy.
-*  
+* Decides that he would figure out how the planets moved, was doomed because he still had the sun going around the Earth.
+* Names his house "the city of the sky".
+* Built a ton of observatories at the house to measure the angles of the planets.
+* Makes the most accurate measurements of the planets without a telescope.
+* Measured the position of Mars within 3" of arc, or 3/60 of a degree of its true position, there was no way to get any more accurate.
+* Was crazy, had a pet moose, friend had a reindeer.
+* Wanted to race them, but moose got drunk and fell down the stairs.
+* Brahe had a gold nose, because he got in a duel over who was the better mathematician, other man used a sword and took his nose off, so Brahe made a gold one.
+* It was fixed to his face using paste.
+* 400 years after his death, they exhumed his body and his nose was gone.
+* Brahe became the royal astronomer of Prague.
+* Reads Kepler's book, writes to him and wants Kepler to come study, Kepler says no.
+* A third letter arrives just as a bishop takes over Kepler's town and demands they all convert.
+* Kepler moves to Prague as a result, Kepler and Brahe got along terribly.
+* The future of astronomy was in the balance, Brahe would give Kepler a single data point every time Kepler wants to leave.
+* The local Duke comes over for dinner, the duke doesn't drink but Brahe is very drunk.
+* Table manners at the time required that nobody leaves the table until the highest ranking member leaves.
+* Brahe's bladder explodes and kills him.
+* Gives Kepler the rest of the data points, and tells Kepler to not have let him live in vain.
+* There are doubts about the legitimacy of the story.
+* In the modern day chemical analysis showed that he probably died of acute mercury poisoning.
+* Another analysis showed that he had been poisoned twice.
+* Many convinced that Kepler did it.
+* More recently it was found that Brahe's brother had showed up twice asking for money.
+* Another hair from the other side of his mustache was tested and no mercury was found.
+* Finally found that mercury was used to treat infection and that Brahe had a bladder infection for decades that weakened his bladder lining to the point that it burst and killed him.
