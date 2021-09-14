@@ -27,7 +27,21 @@ Notes for Astronomy 9.14.21
 * Newton gets a job at the Trinity College, he is able to solve physics problems that no one else is able to.
 * Is promoted to the Lucasian Professor of Math, which still to this day is given to the greatest physicist that can be found.
 * Once in this position Newton does nothing for another 20 years.
-
+* Edmund Halley gets mad and goes to Newton, Newton writes the universal law of gravitation on the board.
+* Newton then gives Halley the proofs of calculus, to which Halley askes Newton why he hasn't published it, and that he must for the sake of humanity.
+* Newton spends 18 months writing it into book format and solved the a very difficult integral.
+* Halley and Newton take it to the royal society, who had used their entire publishing budget on a book about fish, Halley being rich pays for the publishing.
+* The book is instantly famous, recognized as the greatest contribution to human knowledge in history. Within a footnote of the book the age old question of why the tides exist was solved.
+* The book was written in the same format as Euclid's book, making it incredibly dense and boring for the average person.
+* It was so well written and proofed that his work was impossible to disproof.
+* Was knighted by the queen, resigned from being a the professor, an is put in charge of the mint.
+* A conspiracy theory arises that Newton doesn't exist.
+* A swiss mathematician creates a problem where there is two nails with a wire with a bead on in it, the solution is to find the shape that creates the fastest time for the bead to travel from one point to another.
+* Newton became very angry.
+* Newton solves the problem before he goes to bed, invents the calculus of variations that night to prove that the shape is the fastest.
+* Halley askes Newton how he solved so many problems, Newton says that he just thought about the problems.
+* He would just sit in a trance like state and solve for every problem. These trances would physically and mentally hurt him, to the point it nearly  kill him.
+* He says that if it didn't hurt he would have been able to have solved so much more.
 ***
 
 2. Edmund Halley
@@ -51,9 +65,3 @@ Notes for Astronomy 9.14.21
 * This got to Hooke's head who thought he was the greatest physicist alive.
 * 
 * The Kepler problem, planets orbit in an ellipse, Hooke is unable to solve the problem, annoyed Hooke claims to have solved it but won't tell.
-* Edmund Halley gets mad and goes to Newton, Newton writes the universal law of gravitation on the board.
-* Newton then gives Halley the proofs of calculus, to which Halley askes Newton why he hasn't published it, and that he must for the sake of humanity.
-* Newton spends 18 months writing it into book format and solved the a very difficult integral.
-* Halley and Newton take it to the royal society, who had used their entire publishing budget on a book about fish, Halley being rich pays for the publishing.
-* The book is instantly famous, recognized as the greatest contribution to human knowledge in history. Within a footnote of the book the age old question of why the tides exist was solved.
-* The book was written in the same format as Euclid's book, making it incredibly dense and boring for the average person.
