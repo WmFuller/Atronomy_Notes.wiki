@@ -44,6 +44,10 @@ Notes for Astronomy 9.14.21
 * He says that if it didn't hurt he would have been able to have solved so much more.
 * Newton dies at around 80 years old, Christopher Wren designs his tomb.
 * The tomb depicts many of his achievements, including how Newton weighed the solar system.
+* Newton's story as how he discovered gravity
+* Newton was looking at an apple and the moon was next it, he could see that the apple didn't fall due the stem, but the moon didn't fall.
+* He found that moon was falling, but it was also traveling so fast that it was getting to the same position above the earth's surface.
+* 
 
 ***
 
