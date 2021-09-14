@@ -30,4 +30,30 @@ Notes for Astronomy 9.14.21
 
 ***
 
-2.
+2. Edmund Halley
+*
+
+***
+
+3. Christopher Wren
+*
+
+***
+
+4. Robert Hooke
+* Was incredibly famous for discovering the physical law behind the spring, [Hooke's law].
+* This discovery led to the creation of the clock.
+* You can find your latitude by measuring your angle to the north star and the horizon. But longitude is impossible because the stars move east to west.
+* With the invention of the clock you can measure when a specific star appears at a specific time in a specific place on a specific day.
+* If a star rises in London at 10 PM and you're on ship and that same star rises for you at 11 PM then you can figure out how many degrees from London you are.
+* On each ship three clocks were on each ship and it was someone's job to wind the clocks, who would be executed if they failed to wind them.
+* This invention allowed for mass travel to the new world.
+* This got to Hooke's head who thought he was the greatest physicist alive.
+* 
+* The Kepler problem, planets orbit in an ellipse, Hooke is unable to solve the problem, annoyed Hooke claims to have solved it but won't tell.
+* Edmund Halley gets mad and goes to Newton, Newton writes the universal law of gravitation on the board.
+* Newton then gives Halley the proofs of calculus, to which Halley askes Newton why he hasn't published it, and that he must for the sake of humanity.
+* Newton spends 18 months writing it into book format and solved the a very difficult integral.
+* Halley and Newton take it to the royal society, who had used their entire publishing budget on a book about fish, Halley being rich pays for the publishing.
+* The book is instantly famous, recognized as the greatest contribution to human knowledge in history. Within a footnote of the book the age old question of why the tides exist was solved.
+* The book was written in the same format as Euclid's book, making it incredibly dense and boring for the average person.
