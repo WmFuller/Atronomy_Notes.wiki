@@ -42,6 +42,9 @@ Notes for Astronomy 9.14.21
 * Halley askes Newton how he solved so many problems, Newton says that he just thought about the problems.
 * He would just sit in a trance like state and solve for every problem. These trances would physically and mentally hurt him, to the point it nearly  kill him.
 * He says that if it didn't hurt he would have been able to have solved so much more.
+* Newton dies at around 80 years old, Christopher Wren designs his tomb.
+* The tomb depicts many of his achievements, including how Newton weighed the solar system.
+
 ***
 
 2. Edmund Halley
