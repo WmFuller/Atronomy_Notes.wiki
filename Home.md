@@ -1,1 +1,1 @@
-Welcome to the Atronomy_Notes wiki!
+Per audacia ad astra
