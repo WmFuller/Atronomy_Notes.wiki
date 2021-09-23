@@ -29,3 +29,15 @@
 * We also found that due to the craters on the moon, the solar system has a decreasing number of rocks that are impacting objects but are still happening.
 * When the solar system formed there was a period of time called the great bombardment, where massive rocks tens of mile across were hitting the earth, this lasted about 600 million years
 * When this time period ended the highlands on the moon formed, later impacts created the maria.
+*
+* The KT boundary, a black layer of rock in the ground that separates the dinosaurs from today.
+* This layer is filled with iridium, which is extremely rare on Earth.
+* The theory that a meteor killed off the dinosaurs, nobody believed them.
+* Until people were searching for oil and found a crater peak that is 100 miles across in diameter.
+* There are caves in the Yucatan that are dated to 65 million years ago.
+* The size of the rock is 10 kilometers in diameter, going at 70,000 miles per hour, the explosion was somewhere near 100 trillion megatons.
+* The fire from the impact surrounded the earth killing 90% of everything.
+* Everything burned which is why there is black layer that is made of ash.
+* This impact killed off 70% of all species on Earth.
+* Nobody today is paid to find these rocks that can hit the Earth.
+* 
