@@ -40,4 +40,7 @@
 * Everything burned which is why there is black layer that is made of ash.
 * This impact killed off 70% of all species on Earth.
 * Nobody today is paid to find these rocks that can hit the Earth.
-* 
+* The data says that a 100 yard asteroid impact happens every 100 years, and a 10 kilometer impact 100,000,000 years.
+* shoemaker worked for NASA till his death.
+* During this time he wanted to know if there was any water on the moon. 
+* They launched a probe into the surface of the moon 
