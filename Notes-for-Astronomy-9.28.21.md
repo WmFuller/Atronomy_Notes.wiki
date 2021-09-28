@@ -42,4 +42,7 @@
 * => Capture theory => Problems, has too many similarities to the Earth to have formed elsewhere, and also it would be impossible for the Earth to put enough force on the moon to slow it down into orbit.
 * => Regurgitation Theory => Earth had a belly ache and threw up the moon. => Nah
 * => Collision theory: Early solar system earth was hit by a mars sized object in a glancing blow that slowed the object down enough to put it in orbit around the earth and mixed some of the surface rock onto the earth.
+***
+4. Venus
+* Due to its position it either rises right before sunrise or it sets right after sundown.
 * 
