@@ -25,4 +25,21 @@
 * Apollo 15 found a rock, that is called the genesis rock, it is 4.0 billion years old, it is the same age as the oldest rocks on Earth and marks the end of the great bombardment.
 * Rich in Anorthosite, Al2O3.
 * Moonquakes, we left multiple seismometers on the moon.
+* Unfortunately, no moonquakes, so we would crash the lunar modules into the backside of the moon.
+* We found that the moon's core is off center, due to the tidal forces from the earth the core was pulled into a oval shape.
+* This caused the moon to slow its spin rate until all tidal friction was gone.
+* The tidal lock has caused the moon's core to move a lot closer to the Earth.
+* When a massive rock hits the Earth side of the moon the cracks can reach the core due to it being far closer to the surface.
+***
+3. Why is there a moon
+* The moon has large tidal forces on the earths core causing the vast majority of the volcanic action.
+* Data:
+* => The moon has no magnetic field and never had one.
+* => Minerals on the Earth and Moon are very different. Some are similar but the amounts between vary wildly.
+* => Moon has basalt that is chemically identical to Pacific Basin basalt. This is crazy since the chemical makeup of basalt is extremely specific on earth to the degree that we can tell where a piece of basalt came from perfectly on earth.
+* Theories:
+* => Co-Formation (Sister) theory => problem, Earth and moon are made of completely different stuff.
+* => Capture theory => Problems, has too many similarities to the Earth to have formed elsewhere, and also it would be impossible for the Earth to put enough force on the moon to slow it down into orbit.
+* => Regurgitation Theory => Earth had a belly ache and threw up the moon. => Nah
+* => Collision theory: Early solar system earth was hit by a mars sized object in a glancing blow that slowed the object down enough to put it in orbit around the earth and mixed some of the surface rock onto the earth.
 * 
