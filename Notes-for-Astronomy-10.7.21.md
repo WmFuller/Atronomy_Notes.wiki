@@ -6,3 +6,7 @@
 * Venus is a very volcanic planet.
 * Lots of volcanic structures that don't appear on earth.
 * Venus is the most volcanic planet (if Io was a planet it would be the most) in solar system, but they're extinct except 3 that may still be active.
+***
+2. Mars
+* Mars is bright red in the sky, which is why it is named after the god of war.
+* 
