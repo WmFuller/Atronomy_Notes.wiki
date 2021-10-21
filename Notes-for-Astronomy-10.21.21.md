@@ -12,3 +12,13 @@
 * First is "Hello" in a bunch of languages.
 * There is a bunch of songs, pictures, and videos on the record.
 * It is meant to be a message in a bottle of humanity at the time.
+***
+2. Jupiter
+* In Latin Iūpiter, king of the gods, bringer of happiness.
+* The planet is turbulent planet, with the great red spot being an iconic feature on the planet.
+* The great read spot is 1.5x the size of the Earth.
+* The clouds around the storm are higher than the storm.
+* Juno is the current satellite around Jupiter and it is taking stunning photos of the surface.
+* Cassini images of Jupiter as it was on its way to Saturn.
+* Galileo satellite, was not allowed to launch, a student at caltec after failing a midterm was given the task to figure out how to get the thing to Jupiter, he figured it out and it is the way we do it to this day. By slingshot method.
+* Differential rotation tells us that Jupiter is made almost completely of gas.
