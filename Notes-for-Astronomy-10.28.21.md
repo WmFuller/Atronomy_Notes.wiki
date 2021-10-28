@@ -36,3 +36,4 @@
 * Lots of cool photos from Saturn.
 * The rings are at most 6 miles thick.
 * They are directly above the equator of Saturn.
+* Ring names, from out to in: E, G, F, A, B, C, D
